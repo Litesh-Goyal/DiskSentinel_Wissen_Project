@@ -1,0 +1,4 @@
+2026-09-03  1  db-prod-01  utilization_pct >= 85%
+2026-09-05  2  app-node-02  daily_growth_gb >= 40GB (2d)
+2026-09-06  3  db-prod-01  days_to_full <= 5d (4d)
+2026-09-08  4  app-node-02  inode_divergence >= 25%
